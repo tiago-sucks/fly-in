@@ -1,0 +1,9 @@
+# Python artifacts
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
